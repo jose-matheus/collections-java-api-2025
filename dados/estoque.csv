@@ -1,0 +1,13 @@
+codigo;nome;categoria;preco;quantidade
+A001;Arroz branco 5 kg;ALIMENTOS;27.90;40
+A002;Feijão carioca 1 kg;ALIMENTOS;8.49;60
+A003;Café torrado 500 g;ALIMENTOS;19.90;25
+B001;Água mineral 1,5 L;BEBIDAS;3.20;120
+B002;Suco de caju 1 L;BEBIDAS;7.50;4
+L001;Detergente 500 ml;LIMPEZA;2.79;80
+L002;Sabão em pó 1,6 kg;LIMPEZA;21.90;3
+H001;Sabonete;HIGIENE;2.49;150
+P001;Caderno 10 matérias;PAPELARIA;32.00;15
+P002;Caneta esferográfica azul;PAPELARIA;1.90;200
+E001;Fone de ouvido com fio;ELETRONICOS;49.90;8
+E002;Carregador USB-C 20 W;ELETRONICOS;79.00;2
